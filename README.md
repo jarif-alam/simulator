@@ -5,7 +5,7 @@ that your thruster layout really gives roll, pitch and yaw, fly it with a gamepa
 through a faithful port of the ArduSub 4.5.7 controllers, and tune the parameters
 before the first pool session. Everything runs in one HTML file in the browser.
 
-**Open it online:** <https://jarifalamclaude-max.github.io/simulator/> (Chrome or Edge recommended; needs WebGL2).
+**Open it online:** <https://jarif-alam.github.io/simulator/> (Chrome or Edge recommended; needs WebGL2).
 
 **Or offline:** download `dist/duburi-sim.html` and double-click it. Nothing to install.
 
